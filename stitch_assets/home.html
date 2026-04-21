@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Archive | Curated Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#dde4e5",
+                        "on-error": "#fff7f6",
+                        "error-dim": "#5c1202",
+                        "on-tertiary-container": "#456251",
+                        "primary-dim": "#495649",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "on-surface-variant": "#5a6061",
+                        "on-primary-container": "#495549",
+                        "on-error-container": "#742410",
+                        "on-primary-fixed": "#364237",
+                        "surface-tint": "#556255",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-low": "#f2f4f4",
+                        "surface": "#f9f9f9",
+                        "tertiary": "#486554",
+                        "on-primary": "#eefceb",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "surface-dim": "#d4dbdd",
+                        "secondary-container": "#e4e2e1",
+                        "on-tertiary-fixed": "#33503f",
+                        "primary-container": "#d9e6d6",
+                        "error-container": "#fe8b70",
+                        "secondary-dim": "#535353",
+                        "on-surface": "#2d3435",
+                        "background": "#f9f9f9",
+                        "outline-variant": "#adb3b4",
+                        "on-tertiary": "#e6ffed",
+                        "tertiary-fixed-dim": "#ccedd7",
+                        "on-background": "#2d3435",
+                        "inverse-on-surface": "#9c9d9d",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#0c0f0f",
+                        "on-secondary-fixed": "#3f3f3f",
+                        "tertiary-fixed": "#dbfce5",
+                        "secondary-fixed": "#e4e2e1",
+                        "on-tertiary-fixed-variant": "#4f6d5b",
+                        "inverse-primary": "#e7f5e4",
+                        "surface-container": "#ebeeef",
+                        "surface-container-highest": "#dde4e5",
+                        "error": "#9e422c",
+                        "on-secondary-container": "#525151",
+                        "on-secondary": "#fbf8f8",
+                        "primary": "#556255",
+                        "outline": "#757c7d",
+                        "tertiary-dim": "#3d5948",
+                        "secondary": "#5f5f5f",
+                        "primary-fixed-dim": "#cbd8c8",
+                        "on-primary-fixed-variant": "#525f52",
+                        "surface-container-high": "#e4e9ea",
+                        "primary-fixed": "#d9e6d6",
+                        "tertiary-container": "#dbfce5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(24px);
+        }
+        .newsreader { font-family: 'Newsreader', serif; }
+        .inter { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface inter selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-stone-50/70 backdrop-blur-2xl dark:bg-stone-900/70">
+<div class="max-w-screen-2xl mx-auto flex justify-between items-center px-12 py-8">
+<div class="font-serif italic text-2xl font-bold text-stone-900 dark:text-stone-50">
+                The Archive
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-stone-900 dark:text-white border-b border-stone-900 dark:border-stone-50 pb-1 font-medium font-serif text-lg tracking-tight hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Portfolio</a>
+<a class="text-stone-500 dark:text-stone-400 font-normal font-serif text-lg tracking-tight hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">About</a>
+<a class="text-stone-500 dark:text-stone-400 font-normal font-serif text-lg tracking-tight hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Process</a>
+<a class="text-stone-500 dark:text-stone-400 font-normal font-serif text-lg tracking-tight hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-md font-medium scale-100 active:scale-95 transition-transform hover:bg-primary-dim">
+                Inquire
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-screen-2xl mx-auto px-12 pt-32 pb-48 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-8 lg:col-span-7">
+<span class="label-md uppercase tracking-[0.2em] text-outline mb-6 block inter text-xs">Architectural Storytelling</span>
+<h1 class="newsreader text-6xl md:text-8xl lg:text-9xl font-light leading-[1.05] tracking-tight text-on-surface mb-12 italic">
+                    Capturing the <br/>essence of <span class="font-normal not-italic">space &amp; time.</span>
+</h1>
+<p class="inter text-xl md:text-2xl font-light leading-relaxed text-on-surface-variant max-w-xl">
+                    A multidisciplinary design studio dedicated to creating visual legacies through intentional minimalism and editorial precision.
+                </p>
+<div class="mt-16 flex items-center gap-8">
+<button class="group flex items-center gap-3 text-lg font-medium">
+                        View Projects
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_right_alt</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-4 lg:col-span-5 relative">
+<div class="aspect-[3/4] rounded-xl overflow-hidden shadow-2xl shadow-on-surface/5">
+<img alt="Editorial Architecture" class="w-full h-full object-cover" data-alt="Minimalist modern white architecture with clean lines and sharp shadows against a clear pale blue sky, editorial style photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGpYUixffZBXxbhTF9tPXgP3KBTq-6Xf2xSUQWB9dpKz-Cd92IDNxZMFTk0OIMxgvSSodclqSDLoyL4LrpBeM3y52MSy6PGrjYy50-vMrrrNnXP3LQEg8tGrDnoYeyDWQmY2pJtbmTRKupcyJO1wzd9b1jiuQHuE1NuBG_n_iMK9PvdUXTwEz2jq2_bUUWqmtoo9GYtYWyFW2-4-_ndDY-F2vf-cyeBNNlGYTX-eLHCFS40c-KXR4XwiciSN2MLmbthO4SZopLG99Z"/>
+</div>
+<!-- Abstract decorative element -->
+<div class="absolute -bottom-12 -left-12 w-48 h-48 bg-primary-container rounded-full mix-blend-multiply opacity-20 blur-3xl"></div>
+</div>
+</section>
+<!-- About Me Section (The Tonal Shift) -->
+<section class="bg-surface-container-low py-32 md:py-48">
+<div class="max-w-screen-2xl mx-auto px-12 grid grid-cols-1 md:grid-cols-12 gap-24">
+<div class="md:col-span-5 order-2 md:order-1">
+<div class="aspect-square rounded-xl overflow-hidden grayscale">
+<img alt="Professional Portrait" class="w-full h-full object-cover" data-alt="Cinematic black and white portrait of a creative professional in a high-neck sweater looking thoughtfully to the side" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG7MX0IBb10Tnk-c6Pks6k6djDW8ChO5xvQ3HTrIkDOMIJx4_S8RpKCdhWkUBRNpuFpW39NtnQRGJoPMtzSty3y5NN_MLnxhp2YoNqGZWg5SQpYNgpPKyzxzoUybIhMcX7hv2Dyhh2nX29AtkOg_1ZognNfPvg2t9AcUyrfFnpcl96XkELmLHFAJDlE_hrzZQVlXdm1oKL8TVgkFCUzD3ywBZqoCyITnpJBsAWVPEmNg8qPnD-ExqEVIvM9P50NMmr7p3v2Mmt25HD"/>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-center order-1 md:order-2">
+<h2 class="newsreader text-4xl md:text-5xl font-light mb-12">Building artifacts of digital elegance, one pixel at a time.</h2>
+<div class="space-y-8 inter text-lg leading-relaxed text-on-surface-variant max-w-2xl">
+<p>
+                            I believe that great design isn't about what you add, but what you have the courage to leave out. My practice focuses on the intersection of typography, whitespace, and human emotion.
+                        </p>
+<p>
+                            With over a decade of experience partnering with global brands and boutique artisans, I curate experiences that transcend trends. My work is defined by a commitment to longevity, accessibility, and the quiet power of a serif typeface.
+                        </p>
+</div>
+<div class="mt-16 grid grid-cols-2 gap-8 border-t border-outline-variant/20 pt-12">
+<div>
+<span class="block inter text-[10px] uppercase tracking-[0.2em] text-outline mb-2">Philosophy</span>
+<p class="newsreader text-xl">Curated Intent</p>
+</div>
+<div>
+<span class="block inter text-[10px] uppercase tracking-[0.2em] text-outline mb-2">Location</span>
+<p class="newsreader text-xl">Global / Remote</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Bento Grid (Custom UI Pattern) -->
+<section class="max-w-screen-2xl mx-auto px-12 py-32 md:py-48">
+<div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+<div>
+<h2 class="newsreader text-5xl md:text-6xl font-light italic">Selected Works</h2>
+<p class="inter text-on-surface-variant mt-4">A showcase of quiet excellence.</p>
+</div>
+<div class="inter text-sm uppercase tracking-[0.2em] text-outline">
+                    2021 — 2024
+                </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
+<!-- Project 1 (Large) -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="aspect-[16/9] rounded-xl overflow-hidden bg-surface-container mb-6 relative">
+<img alt="Modern Interior" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Ultra-minimalist modern apartment interior with a single designer lamp and large windows casting dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGcPT-eLZY6M3ZNDZ-PDlxNgbr1s3F2qdsRkSHlXxspoaFjg1k3Ufwu6X6VFqeIN36kCL7oT5i8GULfFny-D0IquJccxAbLAHelGIznh_ZDh6rInVH0wKJTMc4IQ60nedjCsatJd4Q_2g4uGubSkUshZY2YTT06qNlYaY1Jzr0zXchubawWhhzj9R1ndMP1_x2t3tqVLXo969yk0fBo_YR2R5__0Nb-e9IkWLaMnjJFBannyd-s4OORb1KaXwNX7gHVw7_Xxn1Hu0g"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="newsreader text-2xl font-medium">Lumina Residence</h3>
+<p class="inter text-on-surface-variant text-sm mt-1">Interior Branding &amp; Wayfinding</p>
+</div>
+<span class="material-symbols-outlined text-outline">north_east</span>
+</div>
+</div>
+<!-- Project 2 (Tall) -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container mb-6">
+<img alt="Minimalist Object" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a handcrafted ceramic vase on a white plinth with a single dried branch, soft neutral tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxcxVwKsNx1SBkPQKfzs9UNYs7bEW_hbzRp68mf2_vdkf0QeG8Jj2y0CGrscTAdhV62CjONgdQ_zJOPhZeskqePXA3tlEtEqP5ow-zC8oErhNdlU18AYQz7jUhmnss6VjhrsfiVIb2u03AdDGBkNUe4JvLBOmohoA1PNUoGEhQIQRnEpxu5DaA3dM_M9nhXRm-WYmBvbCsBEewxPymFHqU0SyovV6rkVz93nSBxtwQsaXB9VUdNjRr4ZEWN_fyuAn8BYTl4C5kac4A"/>
+</div>
+<div>
+<h3 class="newsreader text-2xl font-medium">Form &amp; Void</h3>
+<p class="inter text-on-surface-variant text-sm mt-1">Editorial Photography</p>
+</div>
+</div>
+<!-- Project 3 (Small) -->
+<div class="md:col-span-4 group cursor-pointer md:mt-[-10rem]">
+<div class="aspect-square rounded-xl overflow-hidden bg-surface-container mb-6">
+<img alt="Web Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sleek silver laptop on a stone desk showing a minimalist monochromatic website design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBJHRHSuWLsSidevOH18EfgVBkH-eatUhV90WPmXoGTyBwGeOh0d1mp_q43PEUlE4tz5EfffqbrZzSJaHn3GEBbm_Mi253rYHLxkmx8RwcUUXNqy8nnUHt2LPmR7bcBd73tDB8QomrpUlQAO6aKAVqWJyR_HogsZLeHYcTiAQIwOth6nFwxYd_py86QUKwwNNu60XXQGaG7c4728VcThjNpCkudZeCi0ZGXl1jQUcOMmQJcdr-TeJHxk3GWLlB-tF5zTDdeVdyHfVW"/>
+</div>
+<div>
+<h3 class="newsreader text-2xl font-medium">Ethos Digital</h3>
+<p class="inter text-on-surface-variant text-sm mt-1">UX/UI Design Architecture</p>
+</div>
+</div>
+<!-- Project 4 (Wide) -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="aspect-[16/9] md:aspect-[21/9] rounded-xl overflow-hidden bg-surface-container mb-6">
+<img alt="Urban Landscape" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Abstract view of glass skyscrapers reflecting a sunset, focus on textures and geometric patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDvvjdo1W6QhS-TyHOLVmwEUUzSO6tpif7sFhKIvkfrzSicYQidT5TSiu5WeqI_KX4FaAtDJLqWL5NBFZa-Vs8BTxkjzXNKVepO2ddw2f9s2dxHwn2_41jGp_iEbeI-0QLKmmWQ0ZNDvebz11oAbNnLgdyHyxoqKpZvZlJgw3ahDFfVnNRv58ZpkSaDl7hFkafkCj8rwA-miy_gtOsiuvZ6SVltSQ_EuxVbaJIFZFzGcuJJehs6rjGNzXUSbuvq-jopjfCYZQBptwu"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="newsreader text-2xl font-medium">Refraction Studies</h3>
+<p class="inter text-on-surface-variant text-sm mt-1">Visual Identity System</p>
+</div>
+<span class="material-symbols-outlined text-outline">north_east</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Journal/CTA Section -->
+<section class="max-w-screen-2xl mx-auto px-12 pb-32">
+<div class="bg-primary-container rounded-xl p-16 md:p-32 flex flex-col items-center text-center">
+<span class="inter text-[10px] uppercase tracking-[0.4em] text-on-primary-container mb-8">Ready to collaborate?</span>
+<h2 class="newsreader text-5xl md:text-7xl font-light leading-tight text-on-primary-container mb-12">Let's craft something <br/>truly enduring.</h2>
+<button class="bg-primary text-on-primary px-12 py-5 rounded-full inter font-medium text-lg hover:bg-primary-dim transition-colors shadow-xl shadow-primary/20">
+                    Get in Touch
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 mt-32 bg-stone-100 dark:bg-stone-950">
+<div class="max-w-screen-2xl mx-auto px-12 flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-md">
+<div class="font-serif italic text-xl text-stone-900 dark:text-stone-50 mb-6">The Archive</div>
+<p class="inter text-stone-800 dark:text-stone-200 text-sm leading-relaxed">
+                    A collection of work and thought. Curating the digital landscape with focus on high-fidelity minimalism and narrative structures.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-400 dark:text-stone-600">Explore</span>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-800 dark:text-stone-200 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500 opacity-100 hover:opacity-70" href="#">Journal</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-800 dark:text-stone-200 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500 opacity-100 hover:opacity-70" href="#">Studio</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-800 dark:text-stone-200 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500 opacity-100 hover:opacity-70" href="#">Mentorship</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-400 dark:text-stone-600">Connect</span>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-800 dark:text-stone-200 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500 opacity-100 hover:opacity-70" href="#">Instagram</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-800 dark:text-stone-200 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500 opacity-100 hover:opacity-70" href="#">LinkedIn</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-800 dark:text-stone-200 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500 opacity-100 hover:opacity-70" href="#">Behance</a>
+</div>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto px-12 mt-20 pt-12 border-t border-stone-200 dark:border-stone-800 flex flex-col md:flex-row justify-between items-center gap-6">
+<span class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-400 dark:text-stone-600">© 2024 The Archive Portfolio. Curated with intention.</span>
+<div class="flex gap-8">
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-400 dark:text-stone-600 hover:text-stone-900 dark:hover:text-white transition-colors" href="#">Privacy</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.2em] Inter text-stone-400 dark:text-stone-600 hover:text-stone-900 dark:hover:text-white transition-colors" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>

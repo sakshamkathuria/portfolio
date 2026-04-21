@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Archive — Project Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#dde4e5",
+                        "on-error": "#fff7f6",
+                        "error-dim": "#5c1202",
+                        "on-tertiary-container": "#456251",
+                        "primary-dim": "#495649",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "on-surface-variant": "#5a6061",
+                        "on-primary-container": "#495549",
+                        "on-error-container": "#742410",
+                        "on-primary-fixed": "#364237",
+                        "surface-tint": "#556255",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-low": "#f2f4f4",
+                        "surface": "#f9f9f9",
+                        "tertiary": "#486554",
+                        "on-primary": "#eefceb",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "surface-dim": "#d4dbdd",
+                        "secondary-container": "#e4e2e1",
+                        "on-tertiary-fixed": "#33503f",
+                        "primary-container": "#d9e6d6",
+                        "error-container": "#fe8b70",
+                        "secondary-dim": "#535353",
+                        "on-surface": "#2d3435",
+                        "background": "#f9f9f9",
+                        "outline-variant": "#adb3b4",
+                        "on-tertiary": "#e6ffed",
+                        "tertiary-fixed-dim": "#ccedd7",
+                        "on-background": "#2d3435",
+                        "inverse-on-surface": "#9c9d9d",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#0c0f0f",
+                        "on-secondary-fixed": "#3f3f3f",
+                        "tertiary-fixed": "#dbfce5",
+                        "secondary-fixed": "#e4e2e1",
+                        "on-tertiary-fixed-variant": "#4f6d5b",
+                        "inverse-primary": "#e7f5e4",
+                        "surface-container": "#ebeeef",
+                        "surface-container-highest": "#dde4e5",
+                        "error": "#9e422c",
+                        "on-secondary-container": "#525151",
+                        "on-secondary": "#fbf8f8",
+                        "primary": "#556255",
+                        "outline": "#757c7d",
+                        "tertiary-dim": "#3d5948",
+                        "secondary": "#5f5f5f",
+                        "primary-fixed-dim": "#cbd8c8",
+                        "on-primary-fixed-variant": "#525f52",
+                        "surface-container-high": "#e4e9ea",
+                        "primary-fixed": "#d9e6d6",
+                        "tertiary-container": "#dbfce5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #2d3435;
+            font-family: 'Inter', sans-serif;
+        }
+        .serif { font-family: 'Newsreader', serif; }
+        .glass-nav {
+            background-color: rgba(249, 249, 249, 0.7);
+            backdrop-filter: blur(24px);
+        }
+        .project-card:hover .project-image {
+            transform: scale(1.02);
+        }
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 w-full z-50 bg-stone-50/70 backdrop-blur-2xl dark:bg-stone-900/70">
+<nav class="max-w-screen-2xl mx-auto flex justify-between items-center px-12 py-8">
+<div class="font-serif italic text-2xl font-bold text-stone-900 dark:text-stone-50">
+                The Archive
+            </div>
+<div class="hidden md:flex items-center gap-10 font-serif text-lg tracking-tight Newsreader">
+<a class="text-stone-900 dark:text-white border-b border-stone-900 dark:border-stone-50 pb-1 font-medium transition-all duration-300 ease-in-out" href="#">Portfolio</a>
+<a class="text-stone-500 dark:text-stone-400 font-normal hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">About</a>
+<a class="text-stone-500 dark:text-stone-400 font-normal hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Process</a>
+<a class="text-stone-500 dark:text-stone-400 font-normal hover:text-stone-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-md font-body text-sm tracking-widest uppercase scale-100 active:scale-95 transition-transform">
+                Inquire
+            </button>
+</nav>
+</header>
+<main class="max-w-screen-2xl mx-auto px-12 pt-24">
+<!-- Hero Section -->
+<section class="mb-32">
+<div class="max-w-3xl">
+<h1 class="font-headline text-6xl md:text-8xl italic tracking-tight text-on-surface mb-8">
+                    Selected Works
+                </h1>
+<p class="font-body text-xl text-on-surface-variant leading-relaxed max-w-2xl">
+                    A curated collection of visual narratives, spatial designs, and digital experiences defined by intentionality and timeless aesthetics.
+                </p>
+</div>
+</section>
+<!-- Project Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-y-32 gap-x-12">
+<!-- Project 1 (Large Asymmetric) -->
+<div class="lg:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low mb-6 aspect-[16/10]">
+<img class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Minimalist architectural photography of a concrete museum interior with dramatic shadows and soft morning light entering through high windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL5ZlS_o00iPYKbzTqlBuQ7HyTDyJMPPNOEHxh-S8ICFrtfbIQTb-VWudn_2VAVliP7bZXlcoslgxqplHiamQ3sRzpXCor7lYhLQS6zKRRIdETmnS4Tq7RE-TBdr4afzg9gvlls9GPv9tBb6Riqm68Rsq5EkRTI4EU-pSXM7edVcyNJQQPSzcMRZV8Z3Pxdr0Pm9nFRKRsgCRyHj-oSty7virfSI9Br7m3y1T91D7YMpfka5PNDCLgX3-e9i1FbBNEsxMgYzjT0TdJ"/>
+<div class="project-overlay absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-500"></div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Spatial Design • 2024</span>
+<h3 class="font-headline text-3xl italic">The Concrete Silence</h3>
+<p class="font-body text-on-surface-variant max-w-md">An exploration of brutalist forms through the lens of modern residential living.</p>
+</div>
+</div>
+<!-- Project 2 (Smaller Sidebar) -->
+<div class="lg:col-span-4 lg:mt-24 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low mb-6 aspect-square">
+<img class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Close-up detail of high-end editorial book design featuring elegant serif typography on textured cream paper with minimalist layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7s5vmSjVyOIxoIf_T10UfkzYwycoapJD77j16UNrMxGeEGYYn1hBLCB8_6fzMZJncw_1z-SU7Zqn5YeLJFVilieBG3Lu-eDLQbmz8fhW0Nmcte23ULsI1htFDNhji3kkFSCgYyvh43A91GWZMu3C2LUgp8iKJUCGid5E_eCeg_EnTcB90YyH4i5zlwZS-gqvULoB-ov9zw36D-l6C91st7UY9kfquIi73oGUQvx6zTRT8tgia1kC9l-P8UCdrQGrkjP5FS_q-9MJd"/>
+<div class="project-overlay absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-500"></div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Editorial • 2023</span>
+<h3 class="font-headline text-3xl italic">Ink &amp; Parchment</h3>
+<p class="font-body text-on-surface-variant">Redefining the tactile experience of luxury print journalism.</p>
+</div>
+</div>
+<!-- Project 3 (Centered / Full) -->
+<div class="lg:col-start-3 lg:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low mb-6 aspect-[21/9]">
+<img class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Wide shot of a misty Nordic landscape with a single minimalist cabin reflected in a still dark lake at dawn." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyTRNlHO3FHCx2fDflxEy_mZbKPHEUG0GsDUkV9CCeHC8ouSDkwPpR80wMs5YaeH_rNq2f_PAB8p9HxTHN0cVn-QPXCig1QN_4C6nTiBkr98wN4lrbtUfQdrWvnYKpj5OJBP7ims0a0O1kpGk5eaWbygQng0tj7Kp3wPsEW8AFBX3eSWBtrhL8Dk1vULpOXJ1dQ7gg40ttx15ndcfkw24lCWT55AavUZas1LXhltS7NsMj3PkDCltnjaRe_KBgIgI2WgkBIaf-UGEV"/>
+<div class="project-overlay absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-500"></div>
+</div>
+<div class="flex flex-col gap-2 items-center text-center">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Visual Narrative • 2024</span>
+<h3 class="font-headline text-4xl italic">Northern Solitude</h3>
+<p class="font-body text-on-surface-variant max-w-lg">A photographic journey documenting the quiet power of isolation in the Scandinavian wild.</p>
+</div>
+</div>
+<!-- Project 4 (Small Left) -->
+<div class="lg:col-span-5 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low mb-6 aspect-video">
+<img class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Clean aesthetic product photography of artisan ceramic vases in muted earth tones arranged on a textured stone surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyBsAaLPh1O1EjZ1E2RF_LmoIy_WaylKD3SxUOyfjoLajP6ayuGSg8OLKE6UAKUB-EBAyH7nYu3Fb5i9Wami0mB5v-gGCgkZ8x2h8y_d6CktESLqoOqJBBYCueDIeGO9WCH7BEcfnhO7Jl1rSWezZhdBK3N6vlNcvAGeeUe_gUuWxct1s-vCYB1qq3ZXphMlZTUpTQ8HcoIuF7UAvAHFAZaqTqjkaKbD3TWKQcN7AsUp3WnKi9hsuNVVWH4xqyYknUtTQWU8KVhLQT"/>
+<div class="project-overlay absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-500"></div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Product Identity • 2023</span>
+<h3 class="font-headline text-3xl italic">Elemental Clay</h3>
+<p class="font-body text-on-surface-variant">Identity design for a Tokyo-based ceramics studio focused on raw materiality.</p>
+</div>
+</div>
+<!-- Project 5 (Taller Right) -->
+<div class="lg:col-span-6 lg:col-start-7 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low mb-6 aspect-[4/5]">
+<img class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Elegant interior design of a high-end fashion boutique with minimalist brass fixtures, soft lighting, and wide open spaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKHdgD2wP9te9068zWBtPnc482_HeoTw9rBCAqPsSjtgoI-qjl_jt_CokgKOYMWDANXlKKSgEB2KmcQif-xKfgawh1I4s6UBe9Q6mMqiF0iyHge1a5p5l-3ROGlzBuhMXnenkawEcoII-YsD3yJoefbRVsqw4oOzGTqW9ARYmCvpIuwlJfnF74Fyq9WruCYgjoZtBq2d3ZsDscDk5_CcOHVSQWU8Qa8p3mXzaH4lbtqMv6l6hVXP9HHFRae6lmFTSZCqlnqoY_VH4y"/>
+<div class="project-overlay absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-500"></div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-outline">Curation • 2024</span>
+<h3 class="font-headline text-3xl italic">Aura Boutique</h3>
+<p class="font-body text-on-surface-variant">Interior architecture that breathes. A study in luxury retail and negative space.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-48 py-32 text-center border-t border-outline-variant/15">
+<h2 class="font-headline text-5xl md:text-7xl italic mb-12">Start a conversation.</h2>
+<a class="inline-flex items-center gap-4 group" href="#">
+<span class="font-body text-xl border-b border-on-surface pb-1 transition-all group-hover:pr-4">Let's create something together</span>
+<span class="material-symbols-outlined text-3xl transition-transform group-hover:translate-x-2">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 mt-32 bg-stone-100 dark:bg-stone-950 text-stone-800 dark:text-stone-200">
+<div class="max-w-screen-2xl mx-auto px-12 flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="flex flex-col gap-6">
+<div class="font-serif italic text-xl text-stone-900 dark:text-stone-50">
+                    The Archive
+                </div>
+<p class="font-sans text-[11px] uppercase tracking-[0.2em] Inter max-w-[240px]">
+                    © 2024 The Archive Portfolio. Curated with intention.
+                </p>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-4">
+<h4 class="font-sans text-[11px] uppercase tracking-[0.2em] text-stone-400 dark:text-stone-600">Connect</h4>
+<ul class="flex flex-col gap-2 font-sans text-[11px] uppercase tracking-[0.2em] Inter">
+<li><a class="hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500" href="#">Instagram</a></li>
+<li><a class="hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500" href="#">LinkedIn</a></li>
+<li><a class="hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500" href="#">Behance</a></li>
+<li><a class="hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors duration-500" href="#">Journal</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-sans text-[11px] uppercase tracking-[0.2em] text-stone-400 dark:text-stone-600">Studio</h4>
+<p class="font-sans text-[11px] uppercase tracking-[0.2em] Inter">
+                        Stockholm — Berlin — Remote
+                    </p>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

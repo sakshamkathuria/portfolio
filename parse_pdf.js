@@ -1,0 +1,1 @@
+const fs = require('fs'); const pdf = require('pdf-parse'); async function parse(file) { let dataBuffer = fs.readFileSync(file); let data = await pdf(dataBuffer); console.log('=== ' + file + ' ===\n' + data.text); } async function run() { await parse('Resume_Saksham_latest.pdf'); await parse('Resume_Sakshamsamsung.pdf'); } run();
